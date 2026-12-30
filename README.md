@@ -9,7 +9,7 @@ optimization.
 
 ## Availability and citations
 
-Weibin Zhong and Guoqing Diao are the authors. Guoqing Diao is the maintainer. The package will be made publicly available on GitHub. All R code used for the simulation studies and the real-data application will also be made publicly available.
+Weibin Zhong and Guoqing Diao are the authors. Guoqing Diao is the maintainer. The package is publicly available on [GitHub](https://github.com/diaogq/casecohortSR) under the [GNU General Public License version 3 (GPL-3)](COPYING). All R code used for the simulation studies and the real-data application will also be made publicly available.
 
 Use `citation("casecohortSR")` to cite the technical report by Zhong and Diao (2026) and the article by Pan et al. (2018).
 
@@ -17,9 +17,21 @@ The authors used generative AI to assist with adapting their original C and R co
 
 ## Installation and example
 
-Install from the source tarball with `install.packages("casecohortSR_0.1.3.tar.gz", repos = NULL, type = "source")`.
-A working R source-package compiler and the R packages **Rcpp** and **survival**
-are required.
+Use R 4.1 or later and a C++ toolchain. To install from GitHub, run:
+
+```r
+install.packages("remotes", repos = "https://cloud.r-project.org")
+remotes::install_github("diaogq/casecohortSR", upgrade = "never",
+                       repos = "https://cloud.r-project.org")
+```
+
+To install the archived version from the reproducibility bundle, install
+**Rcpp** and **survival** from CRAN if needed, then run this command from
+the bundle's `analysis/` directory:
+
+```r
+install.packages("casecohortSR_0.1.3.tar.gz", repos = NULL, type = "source")
+```
 
 ```r
 library(casecohortSR)
