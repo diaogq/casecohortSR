@@ -1,0 +1,8 @@
+useDynLib(casecohortSR, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
+importFrom(stats, coef, setNames, vcov)
+export(casecohort_drm)
+export(casecohort_pan)
+S3method(coef, casecohort_sr)
+S3method(vcov, casecohort_sr)
+S3method(print, casecohort_sr)

@@ -1,0 +1,21 @@
+Package: casecohortSR
+Type: Package
+Title: Secondary Response Models for Case-Cohort Studies
+Version: 0.1.3
+Authors@R: c(person("Weibin", "Zhong", role = "aut"),
+    person("Guoqing", "Diao", role = c("aut", "cre"), email = "gdiao@gwu.edu"))
+Description: Fits a joint proportional hazards, generalized linear secondary
+    response, and density-ratio exposure model by nonparametric maximum likelihood.
+    Secondary responses can be Gaussian, binary, or counts. Also fits the multivariate
+    kernel estimated-likelihood comparator of Pan et al. (2018)
+    <doi:10.1111/biom.12838>. Likelihoods, scores, and observed information are evaluated in C++.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: Rcpp, stats, survival
+LinkingTo: Rcpp
+NeedsCompilation: yes
+Packaged: 2026-12-30 21:19:17 UTC; gdiao
+Author: Weibin Zhong [aut],
+  Guoqing Diao [aut, cre]
+Maintainer: Guoqing Diao <gdiao@gwu.edu>

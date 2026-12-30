@@ -1,0 +1,23 @@
+bibentry(
+    bibtype = "TechReport",
+    title = "Joint Semiparametric Regression Models for Secondary Response in Case-Cohort Studies",
+    author = c(person("Weibin", "Zhong"), person("Guoqing", "Diao")),
+    year = "2026",
+    type = "Technical report",
+    institution = "Authors",
+    note = "Technical report",
+    key = "ZhongDiao2026"
+)
+bibentry(
+    bibtype = "Article",
+    title = "Regression analysis for secondary response variable in a case-cohort study",
+    author = c(person("Yinghao", "Pan"), person("Jianwen", "Cai"),
+               person("Sangmi", "Kim"), person("Haibo", "Zhou")),
+    journal = "Biometrics",
+    year = "2018",
+    volume = "74",
+    number = "3",
+    pages = "1014--1022",
+    doi = "10.1111/biom.12838",
+    key = "PanEtAl2018"
+)
