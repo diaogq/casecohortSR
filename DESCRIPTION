@@ -9,7 +9,7 @@ Description: Fits a joint proportional hazards, generalized linear secondary
     Secondary responses can be Gaussian, binary, or counts. Also fits the multivariate
     kernel estimated-likelihood comparator of Pan et al. (2018)
     <doi:10.1111/biom.12838>. Likelihoods, scores, and observed information are evaluated in C++.
-License: file LICENSE
+License: GPL-3
 Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports: Rcpp, stats, survival
