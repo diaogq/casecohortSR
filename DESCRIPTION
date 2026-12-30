@@ -14,8 +14,5 @@ Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports: Rcpp, stats, survival
 LinkingTo: Rcpp
-NeedsCompilation: yes
-Packaged: 2026-12-30 21:19:17 UTC; gdiao
-Author: Weibin Zhong [aut],
-  Guoqing Diao [aut, cre]
-Maintainer: Guoqing Diao <gdiao@gwu.edu>
+URL: https://github.com/diaogq/casecohortSR
+BugReports: https://github.com/diaogq/casecohortSR/issues

@@ -136,3 +136,26 @@ Regression analysis for secondary response variable in a case-cohort study.
 \emph{Biometrics}, 74(3), 1014--1022.
 \doi{10.1111/biom.12838}
 }
+
+\examples{
+set.seed(122)
+n <- 100L
+w <- cbind(w1 = rnorm(n), w2 = rbinom(n, 1, 0.45))
+z <- rnorm(n)
+x <- cbind(x1 = 0.4 * w[, 1] + rnorm(n),
+           x2 = rbinom(n, 1, plogis(w[, 2] - 0.5)))
+y <- 0.5 + 0.6 * x[, 1] - 0.3 * x[, 2] + 0.4 * z + rnorm(n)
+failure <- rexp(n, 0.26 * exp(0.2 * y + 0.3 * x[, 1]))
+censoring <- runif(n, 0.5, 3)
+time <- round(pmin(failure, censoring), 1)
+status <- failure <= censoring
+subcohort <- seq_len(n) \%in\% sample.int(n, 55L)
+
+# Expensive exposures are observed for subcohort members and all cases.
+x[!(status | subcohort), ] <- NA_real_
+
+drm <- casecohort_drm(time, status, y, x, w = w, z = z,
+                      subcohort = subcohort)
+pan <- casecohort_pan(time, status, y, x, subcohort, w = w, z = z)
+cbind(DRM = drm$beta, Pan = pan$beta)
+}

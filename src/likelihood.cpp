@@ -10,6 +10,11 @@ using Rcpp::List;
 using Rcpp::NumericMatrix;
 using Rcpp::NumericVector;
 
+// [[Rcpp::init]]
+void casecohortSR_init(DllInfo *dll) {
+    R_forceSymbols(dll, TRUE);
+}
+
 namespace {
 
 constexpr double log_two_pi = 1.83787706640934548356;
